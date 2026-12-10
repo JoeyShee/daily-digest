@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>2026-12-10 · 今日判断</title>
+<link rel="stylesheet" href="../style.css">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+<nav class="top-nav">
+  <a href="../index.html" class="brand">商业感知</a>
+  <div class="tab-nav">
+<a href="../perception/" class="tab-item active">🌍 今日判断</a>
+<a href="../dual-innovation/" class="tab-item">📈 10x研究</a>
+</div>
+</nav>
+<div class="container">
+  <div class="day-nav">
+    <a href="2026-12-09.html" class="nav-btn">← 前一天</a>
+    <div class="day-title">2026-12-10</div>
+    <a href="../index.html" class="nav-btn">后一天 →</a>
+  </div>
+  <div class="attention-note">先读判断。只有当判断值得追踪时，再展开候选与证据。</div><div class="card collapsed">
+  <div class="card-bar watch"></div>
+  <div class="card-header" onclick="toggleCard(this)">
+    <div><div class="card-type">🟡 候选重定价</div><h2>Watchlist</h2></div>
+    <div class="toggle-icon">▼</div>
+  </div>
+  <div class="card-body"><p>- <strong>Netflix Game Controller 出 US 免费 top50</strong>（12/9 #49 → 本日缺席）：12/7 定案后的首个回撤信号，1 月第一周复扫为最终判别窗——跌出即日历关闭。<br>- <strong>Revolut US 免费 #22（雷达新上榜 #9）+ PayPal 上升</strong>：年末账户/工资单周期嫌疑，单日不立项，跨日 grep 跟踪。<br>- <strong>喜马拉雅 CN 畅销 #40</strong>：跨日第四窗（10/09→11/12→12/09→12/10），攒窗口。<br>- <strong>莫比乌斯之恋 CN 付费 #57</strong>：跨日 5 窗，接近立案线，下次运行做评论词频定性。<br>- <strong>Suno US 畅销 #77</strong>：判负关闭后仍在衰减通道，1 月第二周重开判别照旧。</p></div>
+</div>
+  <footer class="site-footer">
+    <p>Daily Digest · 先形成判断，再占用注意力</p>
+  </footer>
+</div>
+<script>
+var cards=document.querySelectorAll(".card");cards.forEach(function(c,i){if(i>0)c.classList.add("collapsed")});
+document.addEventListener('click',function(e){var h=e.target.closest('.card-header');if(h)h.closest('.card').classList.toggle('collapsed')});
+</script>
+</body>
+</html>
