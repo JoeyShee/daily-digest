@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>2026-12-25 · 今日判断</title>
+<link rel="stylesheet" href="../style.css">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+<nav class="top-nav">
+  <a href="../index.html" class="brand">商业感知</a>
+  <div class="tab-nav">
+<a href="../perception/" class="tab-item active">🌍 今日判断</a>
+<a href="../dual-innovation/" class="tab-item">📈 10x研究</a>
+</div>
+</nav>
+<div class="container">
+  <div class="day-nav">
+    <a href="2026-12-24.html" class="nav-btn">← 前一天</a>
+    <div class="day-title">2026-12-25</div>
+    <a href="../index.html" class="nav-btn">后一天 →</a>
+  </div>
+  <div class="attention-note">先读判断。只有当判断值得追踪时，再展开候选与证据。</div><div class="card collapsed">
+  <div class="card-bar watch"></div>
+  <div class="card-header" onclick="toggleCard(this)">
+    <div><div class="card-type">🟡 候选重定价</div><h2>Watchlist</h2></div>
+    <div class="toggle-icon">▼</div>
+  </div>
+  <div class="card-body"><p>- <strong>VIZIO Remote #41 / Aura Frames #47 / Skylight 畅销 #47（圣诞设备激活潮）</strong>：单日新面孔、跨日 grep 零先例，圣诞晨礼物激活日历嫌疑大，1 月复扫归日历。不立论。<br>- <strong>Muse 畅销 #79 第 2 窗</strong>（12/21 入场分发权论的付费转化读数在增强，但留存口径两套未调和照旧）。<br>- <strong>「翻译已拥有物」家族缺今日读数</strong>（付费榜未扫，AMK AMP 付费榜接口今日未拉取），1 月第一周家族复扫定案照旧。<br>- <strong>Suno 畅销 #89</strong>：12/9 判负关闭后回 top100 边缘（非 top50 复活线），不重开。<br>- <strong>AI 玩具（刘润 079 backfill）</strong>：智能陪伴玩具销售额年增 53% 为 3 月旧数据 backfill，无今日新窗，不立论。</p></div>
+</div>
+  <footer class="site-footer">
+    <p>Daily Digest · 先形成判断，再占用注意力</p>
+  </footer>
+</div>
+<script>
+var cards=document.querySelectorAll(".card");cards.forEach(function(c,i){if(i>0)c.classList.add("collapsed")});
+document.addEventListener('click',function(e){var h=e.target.closest('.card-header');if(h)h.closest('.card').classList.toggle('collapsed')});
+</script>
+</body>
+</html>
