@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>2027-01-02 · 今日判断</title>
+<link rel="stylesheet" href="../style.css">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+<nav class="top-nav">
+  <a href="../index.html" class="brand">商业感知</a>
+  <div class="tab-nav">
+<a href="../perception/" class="tab-item active">🌍 今日判断</a>
+<a href="../dual-innovation/" class="tab-item">📈 10x研究</a>
+</div>
+</nav>
+<div class="container">
+  <div class="day-nav">
+    <a href="2027-01-01.html" class="nav-btn">← 前一天</a>
+    <div class="day-title">2027-01-02</div>
+    <a href="../index.html" class="nav-btn">后一天 →</a>
+  </div>
+  <div class="attention-note">先读判断。只有当判断值得追踪时，再展开候选与证据。</div><div class="card collapsed">
+  <div class="card-bar watch"></div>
+  <div class="card-header" onclick="toggleCard(this)">
+    <div><div class="card-type">🟡 候选重定价</div><h2>Watchlist</h2></div>
+    <div class="toggle-icon">▼</div>
+  </div>
+  <div class="card-body"><p>- <strong>汽水音乐</strong>：畅销 #24（#11→#12→#17→#24 四窗缓降）——12-29「音乐订阅利润池第三竞价方」主论方向偏判负，1 月第二周出 top30 则执行关闭（年卡日历脉冲解释占优）。<br>- <strong>行政 deadline 退潮实验</strong>：Trump Accounts US #3（截止日 2 天后仍 top3）+MyTSA #6——若 1 月第二周快速跌出 top30=纯日历；「大机构官方 App→确定性榜单」形态论第三样本攒窗中。<br>- <strong>frenzy</strong>：US #4（top10 第 28 天）——熟人小圈子社交的春节窗（2 月中）为下一个判别点。<br>- <strong>Muse from Meta</strong>：US #2+畅销 #96（Meta 矩阵分发权论的付费转化持续弱）。<br>- <strong>Netflix Game Controller</strong>：US #1（圣诞窗第四年形态，客厅云游戏日历性，1 月去日历复扫后大概率关闭）。<br>- <strong>新 watch：Super 808 Drums</strong>（AudioKit Pro，12-30 上架 3 天 US 付费 #8）——音乐创作带买断持续供给，黑五礼赠疑云向结构倾斜的第五窗。</p></div>
+</div>
+  <footer class="site-footer">
+    <p>Daily Digest · 先形成判断，再占用注意力</p>
+  </footer>
+</div>
+<script>
+var cards=document.querySelectorAll(".card");cards.forEach(function(c,i){if(i>0)c.classList.add("collapsed")});
+document.addEventListener('click',function(e){var h=e.target.closest('.card-header');if(h)h.closest('.card').classList.toggle('collapsed')});
+</script>
+</body>
+</html>
